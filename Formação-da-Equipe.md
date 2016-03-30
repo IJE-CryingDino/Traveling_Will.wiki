@@ -1,4 +1,4 @@
-*  Gerente - [João Vitor Araujo Moura]()
-* Game Designer - [João Paulo Busche da Cruz]()
-* Programador 1 - [Igor Ribeiro Barbosa Duarte]()
-* Programador 2 - [Vítor Barbosa de Araujo]()
+*  __Gerente -__ [João Vitor Araujo Moura](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Apresenta%C3%A7%C3%A3o-da-Equipe#jo%C3%A3o-vitor-araujo-moura)
+* __Game Designer -__ [João Paulo Busche da Cruz](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Apresenta%C3%A7%C3%A3o-da-Equipe#jo%C3%A3o-paulo-busche-da-cruz)
+* __Programador 1 -__ [Igor Ribeiro Barbosa Duarte](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Apresenta%C3%A7%C3%A3o-da-Equipe#igor-ribeiro-barbosa-duarte)
+* __Programador 2 -__ [Vítor Barbosa de Araujo](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Apresenta%C3%A7%C3%A3o-da-Equipe#v%C3%ADtor-barbosa-de-araujo)
