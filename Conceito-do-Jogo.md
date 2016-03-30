@@ -1,0 +1,1 @@
+Traveling Will é um jogo de plataforma musical que envolve viagem no tempo. Will é o personagem principal, que viaja através de diferentes épocas, cada uma com um estilo musical próprio. Cada fase passa-se em uma época e um lugar diferentes, refletindo tanto no design quanto na sua trilha sonora.
