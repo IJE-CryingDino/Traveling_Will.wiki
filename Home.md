@@ -1,4 +1,4 @@
 This is the homepage of Traveling Will
 
 
-* [Formação da Equipe]()
+* [Formação da Equipe](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Forma%C3%A7%C3%A3o-da-Equipe)
