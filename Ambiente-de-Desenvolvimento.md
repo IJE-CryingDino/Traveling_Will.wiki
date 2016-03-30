@@ -46,7 +46,7 @@ Esta página contém informações sobre o ambiente de desenvolvimento a ser uti
 
 ## APIs de manipulação de arquivos
 
-* Para a manipulação de arquivos do projeto, serão utilizadas duas APIs: uma delas é a própria __SDL__ versão __2.0__ (que também será utilizada como API gráfica) e a outra será a biblioteca __Fstream__, nativa do C++
+* Para a manipulação de arquivos do projeto, serão utilizadas duas APIs: uma delas é a própria __SDL__ versão __2.0__ (que também será utilizada como API gráfica) e a outra será a biblioteca __Fstream__, nativa do C++.
 
 ## Sistemas Operacionais
 
