@@ -1,3 +1,12 @@
+Esta página contém informações sobre o ambiente de desenvolvimento a ser utilizado na implementação do jogo Traveling Will. As informações abrangem os seguintes tópicos:
+
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+
 ## Linguagem de programação
 
 * C++11
