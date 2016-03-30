@@ -3,3 +3,4 @@ This is the homepage of Traveling Will
 
 * [Formação da Equipe](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Forma%C3%A7%C3%A3o-da-Equipe)
 * [Brainstorm](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Brainstorm)
+* [Conceito do Jogo](https://github.com/IJE-Manaslu/Traveling_Will/wiki/Conceito-do-Jogo)
