@@ -27,7 +27,7 @@
 
 * SDL 2.0
 
-## API e áudio
+## API de áudio
 
 * SDL_mixer 2.0
 
