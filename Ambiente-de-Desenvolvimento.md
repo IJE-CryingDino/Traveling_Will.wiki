@@ -23,12 +23,11 @@ O compilador g++ em sua versão 4.8.4 foi escolhido por fazer parte da GNU Compi
 
 ## Linguagem de script
 
-* LUA
+* A linguagem de script LUA foi escolhida por ser a mais usada pelos desenvolvedores de jogos.
 
 ## Editores de texto
 
-* Sublime Text
-* VIM
+* Os editores de texto escolhidos foram o Sublime Text e o VIM por serem bons editores e pela afinidade que os desenvolvedores possuem com eles.
 
 ## Depurador
 
