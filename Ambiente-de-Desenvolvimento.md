@@ -14,11 +14,13 @@ Esta página contém informações sobre o ambiente de desenvolvimento a ser uti
 ## Linguagem de programação
 
 * C++11
+
 A linguagem C++ em sua versão 11 foi escolhida principalmente pelo suporte à SDL, mas também pela experiência que todo o grupo de desenvolvimento possui com tal linguagem.
 
 ## Compilador
 
-* g++ 4.8.4 
+* g++ 4.8.4
+
 O compilador g++ em sua versão 4.8.4 foi escolhido por fazer parte da GNU Compiller Collection, que é um conjunto de compiladores desenvolvido por meio da filosofia de software livre. Além disso, também se pensou na sua robustez e na afinidade do grupo para com ela.
 
 ## Linguagem de script
