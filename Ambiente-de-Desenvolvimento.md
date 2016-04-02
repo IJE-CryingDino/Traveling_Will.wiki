@@ -31,7 +31,7 @@ O compilador g++ em sua versão 4.8.4 foi escolhido por fazer parte da GNU Compi
 
 ## Depurador
 
-* GDB
+* O Depurador escolhido foi o GDB por ser o depurado nativo do Linux, que é o sistema operacional que será utilizado pelos desenvolvedores durante a criação do jogo.
 
 ## Ferramenta de controle de versão
 
