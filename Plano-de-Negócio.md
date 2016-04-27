@@ -6,7 +6,7 @@
 
 O tempo foi escolhido como uma das prioridades por ser fixo e limitante. A data de entrega final está definida para o dia **06/07/2016**, aproximadamente três meses após o começo do projeto, em **abril de 2016**. 
 
-Por ser algo que não é negociável, o cumprimento do cronograma é um dos pontos de maior relevância nesse projeto. Assim, será adotada uma rotina de trabalha que previna atraso em entregas, de forma que todas as partes do cronograma sejam cumpridas no prazo.
+Por ser algo que não é negociável, o cumprimento do cronograma é um dos pontos de maior relevância nesse projeto. Assim, será adotada uma rotina de trabalho que previna atraso em entregas, de forma que todas as partes do cronograma sejam cumpridas no prazo.
 
 ### Escopo
     
