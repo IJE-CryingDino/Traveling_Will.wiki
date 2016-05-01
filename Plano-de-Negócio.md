@@ -59,7 +59,7 @@ Com todos esses fatores em vista e considerando o atual cenário de jogos _indie
 
 ### 7.2. Recursos Humanos
     
-De acordo com o [relatório de gestão da UnB](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015, o custo de um aluno da UnB, por ano, é de **R$ 12130,00** para alunos dos cursos de Música e Design, e de **R$ 11020,00** para alunos do curso de Engenharia de Software. Considerando a média de créditos por ano de cada curso - 37 para alunos de Música (habilitação em Composição), 56 para alunos de Design e  48 para alunos de Engenharia de Software - e uma estimativa de 15 horas por crédito, o custo por hora de cada aluno ficou definido pelos seguintes valores:
+De acordo com o [relatório de gestão da UnB](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015, o custo de um aluno da UnB, por ano, é de **R$ 12.130,00** para alunos dos cursos de Música e Design, e de **R$ 11.020,00** para alunos do curso de Engenharia de Software. Considerando a média de créditos por ano de cada curso - 37 para alunos de Música (habilitação em Composição), 56 para alunos de Design e  48 para alunos de Engenharia de Software - e uma estimativa de 15 horas por crédito, o custo por hora de cada aluno ficou definido pelos seguintes valores:
 
 * Aluno da UnB de Design: **R$ 14,40**
 * Aluno da UnB de Engenharia de Software: **R$ 15,30**
