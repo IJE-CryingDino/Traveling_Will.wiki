@@ -7,10 +7,13 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 [2. Historia do Jogo](#2-historia-do-jogo)
 
 [3. Controles](#3-controles)
+
+[4. Front End](#4-front-end)
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
 |João Paulo Busche|06/05/2016|0.1.0|Inclusão das sessões 1, 2, 3|
+|João Paulo Busche|07/05/2016|0.1.1|Inclusão da sessão 4|
 
 
 # 1. Apresentação do Jogo
@@ -36,3 +39,18 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 |![Tecla Space](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Space.png)|![Botao A](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20A.png)|Pular|
 |![Tecla Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down.png)|![D-Pad Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down.png)|Deslizar|
 |![Tecla X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20X.png)|![Botão B](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20B.png)|Bater|
+
+# 4. Front End
+Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela com o logotipo da empresa, uma tela com o logotipo das tecnologias utilizadas na construção do jogo e uma tela indicando a classificação indicativa do jogo.
+
+Tela da Logo da Empresa
+
+![Logo](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Logo.jpg)
+
+Tela das Tecnologias
+
+![Tecnologias](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Tecnologias.jpg)
+
+Tela da Classificação indicativa
+
+![Indicativa](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Indicativa.jpg)
