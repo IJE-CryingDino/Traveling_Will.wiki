@@ -1,10 +1,10 @@
-# Game Develop Documentation
+# Game Design Document
 Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 
 # Sumário
-[1. Apresentaçã do Jogo](#1-apresentacao-do-jogo)
+[1. Apresentação do Jogo](#1-apresentação-do-jogo)
 
-[2. Historia do Jogo](#2-historia-do-jogo)
+[2. História do Jogo](#2-história-do-jogo)
 
 [3. Controles](#3-controles)
 
@@ -18,13 +18,13 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 
 # 1. Apresentação do Jogo
 ## 1.1 Objetivo do Jogo
-  O Objetivo do jogo é passar por fases no estilo plataforma que possuem o level design que acompanham a música delas. O jogador completa a fase com sucesso ao não ser atingido por nenhum elemento da fase. Cada fase possuirá itens coletáveis que possuirão sons característicos que enriquecem a batida da música. Esses coletáveis servirão para medir a pontuação final do jogador em cada fase.
+  O Objetivo do jogo é passar por fases no estilo plataforma que possuem o *level design* que acompanha a música delas. O jogador completa a fase com sucesso ao não ser atingido por nenhum elemento da fase. Cada fase possuirá itens coletáveis que possuirão sons característicos que enriquecem a batida da música. Esses coletáveis servirão para medir a pontuação final do jogador em cada fase.
 ## 1.2 Principais Características
-  O jogo Traveling Will é um jogo plataforma musical (com o conceito similar de jogos como Bit.Trip Runner e Maestro! Jump in Music). É, também, um jogo *runner*, onde o usuário não controla a movimentação do personagem, mas suas ações. Sendo a personificação da vontade, Will não possui gênero definido, podendo ser escolhido pelo jogador.
+  O jogo Traveling Will é um jogo plataforma musical (com o conceito similar de jogos como *Bit.Trip Runner* e *Maestro! Jump in Music*). É, também, um jogo *runner*, onde o usuário não controla a movimentação do personagem, mas suas ações. Sendo a personificação da vontade, Will não possui gênero definido, podendo ser escolhido pelo jogador.
 
   A música do jogo é um elemento principal dele. No jogo, a música definirá o design da fase e prestar atenção na trilha sonora é essencial para que o jogador passe de fase, já que deve passar sem falhas através dos obstáculos correntes ou voltará ao começo dela. Cada fase possuirá objetos espalhados que poderão ser coletados. Cada objeto é inspirado na temática da fase, adiciona batidas à música e a coleta deles é o que define a nota final do jogador na fase, que irá de 0 a 100. Cada fase terá sua própria temática, baseada no tempo e lugar em que se passa, que influenciará tanto na arte quanto na música dela.
 
-# 2. História
+# 2. História do Jogo
   O jogo começa com Will, a personificação da vontade, passeando por uma floresta no ano de 2016. Quando, de repente, todos os animais começam a cair em desânimo e desistir de se mexer. Então, Will percebe que a fonte disso é um dos lacaios de Sloth, a personificação do ócio e antagonista do jogo, que está roubando a vontade dos seres vivos, os impedindo de crescerem e evoluírem. Decidido a ir atrás de Sloth, Will começa a correr através da floresta para entrar em um portal que o levará a ele, que está em show de rock em 1994.
 
   O jogador controlará Will através de fases de rolagem lateral que acompanharão o ritmo da música. Cada fase será acessada através de um mapa principal - uma espécie de limbo em que as personificações dos sentimentos habitam - que dá acesso às fases em diferentes lugares e períodos (do tempo e da música).
