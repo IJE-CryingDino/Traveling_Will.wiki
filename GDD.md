@@ -31,7 +31,7 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 # 3. Controles
   Sendo um jogo do gênero *runner*, o jogador não controlará a movimentação do personagem. As ações que o jogador poderá executar ao longo do jogo serão pular, deslizar e bater. Os comandos para as ações estão descritos na tabela abaixo.
 
-  |Teclado|*Joystick*(Xbox)|Ação|
+|Teclado|*Joystick*(Xbox)|Ação|
 |----|----|----|
 |![Tecla Space](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Space.png)|![Botao A](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20A.png)|Pular|
 |![Tecla Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down.png)|![D-Pad Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down.png)|Deslizar|
