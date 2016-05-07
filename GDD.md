@@ -43,14 +43,14 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 # 4. Front End
 Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela com o logotipo da empresa, uma tela com o logotipo das tecnologias utilizadas na construção do jogo e uma tela indicando a classificação indicativa do jogo.
 
-Tela da Logo da Empresa
+* Tela com o Logotipo da Empresa
 
 ![Logo](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Logo.jpg)
 
-Tela das Tecnologias
+* Tela com os Logotipos das Tecnologias
 
 ![Tecnologias](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Tecnologias.jpg)
 
-Tela da Classificação indicativa
+* Tela com a Classificação Indicativa
 
 ![Indicativa](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Indicativa.jpg)
