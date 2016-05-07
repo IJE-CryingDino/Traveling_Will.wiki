@@ -2,9 +2,9 @@
 Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 
 # Sumário
-[1. Apresentaçã do Jogo](#1-apresentacao-do-jogo)
+[1. Apresentação do Jogo](#1-apresentacao-do-jogo)
 
-[2. Historia do Jogo](#2-historia-do-jogo)
+[2. História do Jogo](#2-historia-do-jogo)
 
 [3. Controles](#3-controles)
 ## Tabela de Versões
