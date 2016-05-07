@@ -1,4 +1,4 @@
-# Game Design Documentation
+# Game Design Document
 Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 
 # Sumário
