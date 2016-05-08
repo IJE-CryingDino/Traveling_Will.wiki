@@ -9,11 +9,14 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 [3. Controles](#3-controles)
 
 [4. Front End](#4-front-end)
+
+[5. Requisitos Tecnológicos](#5-requisitos-tecnológicos)
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
 |João Paulo Busche|06/05/2016|0.1.0|Inclusão das sessões 1, 2, 3|
 |João Paulo Busche|07/05/2016|0.1.1|Inclusão da sessão 4|
+|João Paulo Busche|08/05/2016|0.1.2|Inclusão da sessão 5|
 
 
 # 1. Apresentação do Jogo
@@ -54,3 +57,8 @@ Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela c
 * Tela com a Classificação Indicativa
 
 ![Indicativa](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Indicativa.jpg)
+
+# 5. Requisitos Tecnológicos
+* O jogo Traveling Will será desenvolvido no sistema operacional *Linux*, usando a biblioteca SDL 2.0 da linguagem de programação C++ 11, será usado os editores *Sublime Text* e *Vim* para a codificação. Também sera usado a linguagem Lua para script,  g++ 4.8.4 para a compilação do código e GDB, sendo um depurador nativo do *Linux*, para depurar o código.
+* A principio as fases serão criadas diretamente no código, não havendo nenhum editor de fases. O design da fase será feito nos programas *Photoshop* e *Sketchbook Express*. A trilha sonora do jogo será composta nos programas *Musescore*, *Sonar* e *Soundforge*.
+* A princípio o jogo não possuirá *cheats*.
