@@ -59,6 +59,6 @@ Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela c
 ![Indicativa](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Janela%20Indicativa.jpg)
 
 # 5. Requisitos Tecnológicos
-* O jogo Traveling Will será desenvolvido no sistema operacional *Linux*, usando a biblioteca SDL 2.0 da linguagem de programação C++11, serão usados os editores de texto *Sublime Text* e *Vim* para a codificação. Também será usada a linguagem Lua para script, g++ 4.8.4 para a compilação do código e GDB, um depurador nativo do *Linux*, para depurar o código.
+* O jogo Traveling Will será desenvolvido no sistema operacional *Linux*, usando a biblioteca SDL 2.0 da linguagem de programação C++11. Serão usados os editores de texto *Sublime Text* e *Vim* para a codificação. Também será usada a linguagem Lua para script, g++ 4.8.4 para a compilação do código e GDB, um depurador nativo do *Linux*, para depurar o código.
 * A princípio, as fases serão criadas diretamente no código, não havendo nenhum editor de fases. O design das fases será feito nos programas *Adobe Photoshop* e *Sketchbook Express*. A trilha sonora do jogo será composta nos programas *Musescore*, *Sonar* e *Soundforge*.
 * A princípio, o jogo não possuirá *cheats*.
