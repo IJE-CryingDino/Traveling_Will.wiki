@@ -1,5 +1,4 @@
 # Game Design Document
-Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 
 # Sumário
 [1. Apresentação do Jogo](#1-apresentação-do-jogo)
@@ -17,6 +16,7 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
 |João Paulo Busche|06/05/2016|0.1.0|Inclusão das sessões 1, 2, 3|
 |João Paulo Busche|07/05/2016|0.1.1|Inclusão da sessão 4|
 |João Paulo Busche|08/05/2016|0.1.2|Inclusão da sessão 5|
+|João Paulo Busche|20/05/2016|0.1.3|Atualização da sessão 3|
 
 
 # 1. Apresentação do Jogo
@@ -35,13 +35,24 @@ Game Designer: João Paulo Busche (joaopaulo.busche@gmail.com)
   Como única esperança das pessoas, Will irá perseguir Sloth através da eras para vencê-lo e devolver a vontade das pessoas. Para isso, o jogador deverá passar por diversas fases em diferentes eras (desde os tempos jurássicos ao futuro tecnológico), seguindo o ritmo da música para concluí-las com sucesso. Após passar por todas as fases, o jogador irá enfrentar uma batalha musical contra Sloth que decidirá o destino da humanidade.
 
 # 3. Controles
-  Sendo um jogo do gênero *runner*, o jogador não controlará a movimentação do personagem. As ações que o jogador poderá executar ao longo do jogo serão pular, deslizar e bater. Os comandos para as ações estão descritos na tabela abaixo.
+  Sendo um jogo do gênero *runner*, o jogador não controlará a movimentação do personagem. As ações que o jogador poderá executar ao longo do jogo serão pular, deslizar e bater. Os comandos para as ações estão descritos nas tabelas abaixo.
+
+  Tabela de Controle no Jogo
 
 |Teclado|*Joystick*(Xbox)|Ação|
 |----|----|----|
 |![Tecla Space](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Space.png)|![Botao A](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20A.png)|Pular|
 |![Tecla Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down.png)|![D-Pad Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down.png)|Deslizar|
 |![Tecla X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20X.png)|![Botão B](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20B.png)|Bater|
+|![Tecla Esc](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20Esc.png)|![Botão Start](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20Start.png)|Abrir Menu|
+
+Tabela de Controle na Tela de Início/Menu
+
+|Teclado|*Joystick*(Xbox)|Ação|
+|----|----|----|
+|![Tecla C](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20C.png)|![Botão X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20X.png)|Selecionar|
+|![Tecla Down e Up](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down-Up.png)|![D-Pad Down e Up](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down-Up.png)|Percorrer pelo Menu|
+
 
 # 4. Front End
 Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela com o logotipo da empresa, uma tela com o logotipo das tecnologias utilizadas na construção do jogo e uma tela indicando a classificação indicativa do jogo.
