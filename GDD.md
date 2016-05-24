@@ -103,14 +103,14 @@ A tela de crédito será uma opção na tela de abertura. Nessa tela, contém o 
 
 # 7. Câmera e HUD
 ## 7.1. Câmera
-A câmera do jogo é definida como 2D com *scrolling*, este tipo de câmera é padrão em jogos *runners* e plataformas. Por ser um jogo em 2D a câmera só se moverá em duas dimensões, e por ser *scrolling* a câmera avançara pela fase, automaticamente, ou seja, o jogador não poderá mexer na câmera.
+A câmera do jogo é definida como 2D com *scrolling*. Esse tipo de câmera é padrão em jogos *runners*. Por ser um jogo em 2D, a câmera só se moverá em duas dimensões. Por ser *scrolling*, a câmera avançará pela fase independente dos movimentos do jogador.
 ## 7.2. HUD
-No HUD do jogo, será mostrado pro usuário: uma barra de progressão da fase, numero de coletáveis da fase e quantos coletáveis já foram coletados. Apos a finalização da fase será mostrada a pontuação. Como o jogo será de vida única, não possuirá no HUD demostração da barra de vida ou quantidade de vidas restantes.
+No HUD do jogo, serão mostrados para o usuário uma barra de progressão da fase e quantos coletáveis já foram coletados. Após a finalização da fase, será mostrada a pontuação. Como o jogo será de vida única, não haverá, no HUD, demonstração de barra de vida ou quantidade de vidas restantes.
 
 ![HUD](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/HUD.jpg)
 
 # 8. Saúde
-* O jogo será de vida única, ou seja, caso o jogador fique preso durante a fase, ou colida com um inimigo sem fazer a ação de bater, este será declarado morto e recomeçara a fase no início.
-* Não possuirá no HUD nenhuma demostração da barra de vida ou quantidade de vidas restantes.
-* No jogo não possuirá objetos ou *power-ups* que afetem o estado da saúde do personagem principal.
-* Não haverá o sistema de *checkpoints* no jogo. Os *saves* serão feitos automaticamente, porem só salvarão em qual fase o jogador esta. Os *loads* serão feitos quando o jogador selecionar o modo história no menu.
+* O jogo será de vida única. Caso o jogador fique preso durante a fase ou colida com um inimigo sem estar batendo, ele será declarado morto e recomeçará a fase no início.
+* No HUD, não haverá nenhuma demostração de barra de vida ou quantidade de vidas restantes.
+* No jogo, não haverá objetos ou *power-ups* que afetem o estado da saúde do personagem principal.
+* Não haverá sistema de *checkpoints* no jogo. Os *saves* serão feitos automaticamente, porem só salvarão ao final de cada fase. Os *loads* serão feitos quando o jogador selecionar o modo História no menu.
