@@ -77,7 +77,7 @@ Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela c
 * A princípio, as fases serão criadas diretamente no código, não havendo nenhum editor de fases. O design das fases será feito nos programas *Adobe Photoshop* e *Sketchbook Express*. A trilha sonora do jogo será composta nos programas *Musescore*, *Sonar* e *Soundforge*.
 * A princípio, o jogo não possuirá *cheats*.
 
-# 6.Telas
+# 6. Telas
 ## 6.1 Tela de Abertura
 O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, teclado ou *joystick*. Nesse menu serão disponibilizadas quatro opções para o jogador:
 * **História:** Local onde o jogador inicializa o jogo. Nesse modo, o jogador irá jogar a história do jogo. O progresso do jogador será salvo automaticamente e quando o modo for inicializado de novo, ele começará de onde parou.
