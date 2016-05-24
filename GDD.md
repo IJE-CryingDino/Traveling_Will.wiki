@@ -10,6 +10,8 @@
 [4. Front End](#4-front-end)
 
 [5. Requisitos Tecnológicos](#5-requisitos-tecnológicos)
+
+[6. Telas](#6-telas)
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
@@ -17,12 +19,13 @@
 |João Paulo Busche|07/05/2016|0.1.1|Inclusão da sessão 4|
 |João Paulo Busche|08/05/2016|0.1.2|Inclusão da sessão 5|
 |João Paulo Busche|20/05/2016|0.1.3|Atualização da sessão 3|
+|João Paulo Busche|23/05/2016|0.1.4|Inclusão da sessão 6|
 
 
 # 1. Apresentação do Jogo
-## 1.1 Objetivo do Jogo
+## 1.1. Objetivo do Jogo
   O Objetivo do jogo é passar por fases no estilo plataforma que possuem o *level design* que acompanha a música delas. O jogador completa a fase com sucesso ao não ser atingido por nenhum elemento da fase. Cada fase possuirá itens coletáveis que possuirão sons característicos que enriquecem a batida da música. Esses coletáveis servirão para medir a pontuação final do jogador em cada fase.
-## 1.2 Principais Características
+## 1.2. Principais Características
   O jogo Traveling Will é um jogo plataforma musical (com o conceito similar de jogos como *Bit.Trip Runner* e *Maestro! Jump in Music*). É, também, um jogo *runner*, onde o usuário não controla a movimentação do personagem, mas suas ações. Sendo a personificação da vontade, Will não possui gênero definido, podendo ser escolhido pelo jogador.
 
   A música do jogo é um elemento principal dele. No jogo, a música definirá o design da fase e prestar atenção na trilha sonora é essencial para que o jogador passe de fase, já que deve passar sem falhas através dos obstáculos correntes ou voltará ao começo dela. Cada fase possuirá objetos espalhados que poderão ser coletados. Cada objeto é inspirado na temática da fase, adiciona batidas à música e a coleta deles é o que define a nota final do jogador na fase, que irá de 0 a 100. Cada fase terá sua própria temática, baseada no tempo e lugar em que se passa, que influenciará tanto na arte quanto na música dela.
@@ -73,3 +76,24 @@ Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela c
 * O jogo Traveling Will será desenvolvido no sistema operacional *Linux*, usando a biblioteca SDL 2.0 da linguagem de programação C++11. Serão usados os editores de texto *Sublime Text* e *Vim* para a codificação. Também será usada a linguagem Lua para script, g++ 4.8.4 para a compilação do código e GDB, um depurador nativo do *Linux*, para depurar o código.
 * A princípio, as fases serão criadas diretamente no código, não havendo nenhum editor de fases. O design das fases será feito nos programas *Adobe Photoshop* e *Sketchbook Express*. A trilha sonora do jogo será composta nos programas *Musescore*, *Sonar* e *Soundforge*.
 * A princípio, o jogo não possuirá *cheats*.
+
+# 6.Telas
+## 6.1 Tela de Abertura
+O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, teclado ou *joystick*. Nesse menu serão disponibilizadas quatro opções para o jogador:
+* **História:** Local onde o jogador inicializa o jogo. Nesse modo, o jogador irá jogar a história do jogo. O progresso do jogador será salvo automaticamente e quando o modo for inicializado de novo, ele começará de onde parou.
+* **Fases:** Nesse modo, o jogador poderá jogar cada fase previamente jogada no modo história, separadamente e sem ordem, podendo assim coletar todos os objetos disponíveis da fase.
+* **Opções:** Local onde o jogador poderá configurar aspectos do jogo como volume do jogo, resolução da tela, entre outros.
+* **Sair:** Opção onde o jogador encerra o jogo.
+  *  Tela de Abertura
+
+  ![Abertura](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Menu-Inicial.jpg)
+
+  * Tela de Opções
+
+  ![Opções](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Op%C3%A7oes.jpg)
+
+## 6.2. Tela de Crédito
+A tela de crédito será uma opção na tela de abertura. Nessa tela, contém o nome de todos os integrantes e suas respectivas funções no desenvolvimento do jogo.
+* Tela de Crédito
+
+  ![Crédito](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Credito.jpg)
