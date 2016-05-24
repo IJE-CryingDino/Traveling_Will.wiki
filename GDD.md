@@ -12,6 +12,10 @@
 [5. Requisitos Tecnológicos](#5-requisitos-tecnológicos)
 
 [6. Telas](#6-telas)
+
+[7. Câmera e HUD](#7-câmera-e-hud)
+
+[8. Saúde](#8-saúde)
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
@@ -20,6 +24,7 @@
 |João Paulo Busche|08/05/2016|0.1.2|Inclusão da sessão 5|
 |João Paulo Busche|20/05/2016|0.1.3|Atualização da sessão 3|
 |João Paulo Busche|23/05/2016|0.1.4|Inclusão da sessão 6|
+|João Paulo Busche|24/05/2016|0.1.5|Inclusão das sessões 7 e 8|
 
 
 # 1. Apresentação do Jogo
@@ -47,7 +52,6 @@
 |![Tecla Space](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Space.png)|![Botao A](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20A.png)|Pular|
 |![Tecla Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down.png)|![D-Pad Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down.png)|Deslizar|
 |![Tecla X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20X.png)|![Botão B](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20B.png)|Bater|
-|![Tecla Esc](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20Esc.png)|![Botão Start](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20Start.png)|Abrir Menu|
 
 Tabela de Controle na Tela de Início/Menu
 
@@ -78,7 +82,7 @@ Ao inicializar o jogo, haverá três telas antes do menu, sendo elas: uma tela c
 * A princípio, o jogo não possuirá *cheats*.
 
 # 6. Telas
-## 6.1 Tela de Abertura
+## 6.1. Tela de Abertura
 O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, teclado ou *joystick*. Nesse menu serão disponibilizadas quatro opções para o jogador:
 * **História:** Local onde o jogador inicializa o jogo. Nesse modo, o jogador irá jogar a história do jogo. O progresso do jogador será salvo automaticamente e quando o modo for inicializado de novo, ele começará de onde parou.
 * **Fases:** Nesse modo, o jogador poderá jogar cada fase previamente jogada no modo história, separadamente e sem ordem, podendo assim coletar todos os objetos disponíveis da fase.
@@ -91,9 +95,22 @@ O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, te
   * Tela de Opções
 
   ![Opções](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Op%C3%A7oes.jpg)
-
 ## 6.2. Tela de Crédito
 A tela de crédito será uma opção na tela de abertura. Nessa tela, contém o nome de todos os integrantes e suas respectivas funções no desenvolvimento do jogo.
 * Tela de Crédito
 
   ![Crédito](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Credito.jpg)
+
+# 7. Câmera e HUD
+## 7.1. Câmera
+A câmera do jogo é definida como 2D com *scrolling*, este tipo de câmera é padrão em jogos *runners* e plataformas. Por ser um jogo em 2D a câmera só se moverá em duas dimensões, e por ser *scrolling* a câmera avançara pela fase, automaticamente, ou seja, o jogador não poderá mexer na câmera.
+## 7.2. HUD
+No HUD do jogo, será mostrado pro usuário: uma barra de progressão da fase, numero de coletáveis da fase e quantos coletáveis já foram coletados. Apos a finalização da fase será mostrada a pontuação. Como o jogo será de vida única, não possuirá no HUD demostração da barra de vida ou quantidade de vidas restantes.
+
+![HUD](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/HUD.jpg)
+
+# 8. Saúde
+* O jogo será de vida única, ou seja, caso o jogador fique preso durante a fase, ou colida com um inimigo sem fazer a ação de bater, este será declarado morto e recomeçara a fase no início.
+* Não possuirá no HUD nenhuma demostração da barra de vida ou quantidade de vidas restantes.
+* No jogo não possuirá objetos ou *power-ups* que afetem o estado da saúde do personagem principal.
+* Não haverá o sistema de *checkpoints* no jogo. Os *saves* serão feitos automaticamente, porem só salvarão em qual fase o jogador esta. Os *loads* serão feitos quando o jogador selecionar o modo história no menu.
