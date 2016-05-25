@@ -25,6 +25,7 @@
 |João Paulo Busche|20/05/2016|0.1.3|Atualização da sessão 3|
 |João Paulo Busche|23/05/2016|0.1.4|Inclusão da sessão 6|
 |João Paulo Busche|24/05/2016|0.1.5|Inclusão das sessões 7 e 8|
+|João Paulo Busche|24/05/2016|0.1.6|Inclusão da sessão 9|
 
 
 # 1. Apresentação do Jogo
@@ -114,3 +115,10 @@ No HUD do jogo, serão mostrados para o usuário uma barra de progressão da fas
 * No HUD, não haverá nenhuma demostração de barra de vida ou quantidade de vidas restantes.
 * No jogo, não haverá objetos ou *power-ups* que afetem o estado da saúde do personagem principal.
 * Não haverá sistema de *checkpoints* no jogo. Os *saves* serão feitos automaticamente, porem só salvarão ao final de cada fase. Os *loads* serão feitos quando o jogador selecionar o modo História no menu.
+
+# 9. Sistema de Pontuação
+* A pontuação do jogador será definida pela quantidade de coletáveis que foram coletados durante a fase. Será exibida uma mensagem e a pontuação do jogador, numa escala de 0 a 100 em porcentagem. A pontuação será 0 porcento caso o jogador não colete nenhum artefato e 100 porcento caso colete todos os artefatos.
+* O jogo possuirá um *ranking* local, onde o jogador poderá ver seu desempenho na fase. Será exibido uma tabela com o numero de artefatos coletados na fase e sua respectiva pontuação.
+* O jogo não possuirá conquistas.
+
+![Pontuação](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Pontua%C3%A7%C3%A3o.jpg)
