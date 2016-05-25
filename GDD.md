@@ -131,12 +131,10 @@ No HUD do jogo, serão mostrados para o usuário uma barra de progressão da fas
 ![Pontuação](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Pontua%C3%A7%C3%A3o.jpg)
 
 # 10. Personagem Principal
-## 10.1. Descrição
-Todos os seres vivos possuem sentimentos, nesse jogo iremos contar a aventura das personificações desse sentimentos, mais especificamente do sentimento da vontade. Will é um personagem carismático, eles está sempre de bom humor e pronto para fazer qualquer coisa que desejar.
+## 10.1. Descrição e Motivação
+Will é um personagem carismático, eles está sempre de bom humor e pronto para fazer qualquer coisa que desejar.Ao perceber que os lacaios de Sloth estão roubando as vontades dos seres, para que assim Sloth fique cada vez mais poderoso, Will persegue eles até dar de encontro com Sloth, porém já e tarde demais. Will é derrotado por Sloth, mas ainda há esperança, ele deve agora percorrer pelas eras, restaurando as vontades das pessoas.
 
 ![Will Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Will%20Conceitual.png)
-## 10.2. Motivação
-Ao perceber que os lacaios de Sloth estão roubando as vontades dos seres, para que assim Sloth fique cada vez mais poderoso, Will persegue eles até dar de encontro com Sloth, porém já e tarde demais. Will é derrotado por Sloth, mas ainda há esperança, ele deve agora percorrer pelas eras, restaurando as vontades das pessoas.
 ## 10.3. Atributos e Habilidades
 Will tem as habilidades de pular, deslizar e bater nos lacaios de Sloth, todas as habilidades de Will serão disponibilizadas já no inicio do jogo e serão imutáveis no percorrer do jogo. A habilidade de bater, será feita apenas num combate corpo-a-corpo.
 Will é um personagem de tamanho de 45(*pixels*) de altura por 57(*pixels*) de largura,na ação de delizar, a altura de Will será de 30(*pixels*), na ação de pular, Will pulará uma altura de 75(*pixels*). A velocidade do Will será de acordo com a musica da fase.
