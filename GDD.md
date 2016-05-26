@@ -136,8 +136,8 @@ Will é um personagem carismático, eles está sempre de bom humor e pronto para
 
 ![Will Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Will%20Conceitual.png)
 ## 10.3. Atributos e Habilidades
-Will tem as habilidades de pular, deslizar e bater nos lacaios de Sloth, todas as habilidades de Will serão disponibilizadas já no inicio do jogo e serão imutáveis no percorrer do jogo. A habilidade de bater, será feita apenas num combate corpo-a-corpo.
-Will é um personagem de tamanho de 45(*pixels*) de altura por 57(*pixels*) de largura,na ação de delizar, a altura de Will será de 30(*pixels*), na ação de pular, Will pulará uma altura de 75(*pixels*). A velocidade do Will será de acordo com a musica da fase.
+Will tem as habilidades de pular, deslizar e bater nos lacaios de Sloth. Todas as habilidades de Will estarão disponíveis no início do jogo.
+Seu tamanho é de 45(*pixels*) de altura por 57(*pixels*) de largura. Na ação de delizar, a altura de Will será de 30(*pixels*). Na ação de pular, Will pulará uma altura de 75(*pixels*). A velocidade do Will será de acordo com a música da fase.
 
 ![Will](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Will.png)
 
