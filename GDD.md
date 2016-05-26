@@ -132,20 +132,20 @@ No HUD do jogo, serão mostrados para o usuário uma barra de progressão da fas
 
 # 10. Personagem Principal
 ## 10.1. Descrição e Motivação
-Will é um personagem carismático, eles está sempre de bom humor e pronto para fazer qualquer coisa que desejar.Ao perceber que os lacaios de Sloth estão roubando as vontades dos seres, para que assim Sloth fique cada vez mais poderoso, Will persegue eles até dar de encontro com Sloth, porém já e tarde demais. Will é derrotado por Sloth, mas ainda há esperança, ele deve agora percorrer pelas eras, restaurando as vontades das pessoas.
+O principal personagem do jogo é Will. Ele é a personificação da vontade e possui a habilidade de viajar no tempo e no espaço. Ao descobrir que Sloth, a personificação do ócio, e seus lacaios estão roubando a vontade dos seres vivos através das eras, parte em busca de Sloth para pará-lo. 
 
 ![Will Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Will%20Conceitual.png)
 ## 10.3. Atributos e Habilidades
 Will tem as habilidades de pular, deslizar e bater nos lacaios de Sloth. Todas as habilidades de Will estarão disponíveis no início do jogo.
-Seu tamanho é de 45(*pixels*) de altura por 57(*pixels*) de largura. Na ação de delizar, a altura de Will será de 30(*pixels*). Na ação de pular, Will pulará uma altura de 75(*pixels*). A velocidade do Will será de acordo com a música da fase.
+Seu tamanho é de 45(*pixels*) de altura por 57(*pixels*) de largura. Na ação de deslizar, a altura de Will será de 30(*pixels*). Na ação de pular, Will pulará uma altura de 75(*pixels*). A velocidade do Will será de acordo com a música da fase.
 
 ![Will](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Will.png)
 
 # 11. Personagens do Mundo do Jogo
-O personagem principal do jogo é o Will, no entanto, alguns outros personagens também compõe o universo do  jogo, esse são apresentados como inimigos do Will. A princípio haverá mais dois personagens que irão interagir no mundo do jogo: Sloth e seus lacaios.
-* **Sloth:** Vilão principal do jogo, representa a personificação do ócio, possui como objetivo final extinguir toda a vontade dos seres vivos. Será representado como o boss do jogo.
+Além do Will, outros personagens também fazem parte da história do jogo. A princípio, haverá mais dois personagens que irão interagir no mundo do jogo: Sloth e seus lacaios.
+* **Sloth:** Vilão principal do jogo. Representa a personificação do ócio e possui como objetivo final extinguir toda a vontade dos seres vivos. Será representado como o *boss* do jogo.
 
 ![Sloth Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Ocio%20Conceitual.png)
-* **Lacaios:** Lacaios de Sloth, estão espalhados pelo mundo em diferentes eras para roubar a vontade dos seres vivos. Serão os inimigos de Will no decorrer do jogo, sendo divido em duas categorias: invencível, onde Will deverá pular ou deslizar deles; vencível, onde Will terá que bater para passar por eles.
+* **Lacaios:** Lacaios de Sloth, estão espalhados pelo mundo em diferentes eras para roubar a vontade dos seres vivos. Serão os inimigos de Will no decorrer do jogo, sendo divido em duas categorias: invencíveis, que Will deverá pular ou deslizar para desviá-los e vencíveis, que Will pode vencê-los batendo neles.
 
 ![Lacaio Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Lacaio%20Conceitual.png)
