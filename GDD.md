@@ -22,6 +22,8 @@
 [10. Personagem Principal](#10-personagem-principal)
 
 [11. Personagens do Mundo do Jogo](#11-personagens-do-mundo-do-jogo)
+
+[12. Progresso do Jogo](#12-progresso-do-jogo)
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
@@ -33,6 +35,7 @@
 |João Paulo Busche|24/05/2016|0.1.5|Inclusão das sessões 7 e 8|
 |João Paulo Busche|24/05/2016|0.1.6|Inclusão da sessão 9|
 |João Paulo Busche|25/05/2016|0.1.7|Inclusão das sessões 10 e 11|
+|João Paulo Busche|17/06/2016|0.2.0|Inclusão da sessão 12|
 
 
 # 1. Apresentação do Jogo
@@ -132,7 +135,7 @@ No HUD do jogo, serão mostrados para o usuário uma barra de progressão da fas
 
 # 10. Personagem Principal
 ## 10.1. Descrição e Motivação
-O principal personagem do jogo é Will. Ele é a personificação da vontade e possui a habilidade de viajar no tempo e no espaço. Ao descobrir que Sloth, a personificação do ócio, e seus lacaios estão roubando a vontade dos seres vivos através das eras, parte em busca de Sloth para pará-lo. 
+O principal personagem do jogo é Will. Ele é a personificação da vontade e possui a habilidade de viajar no tempo e no espaço. Ao descobrir que Sloth, a personificação do ócio, e seus lacaios estão roubando a vontade dos seres vivos através das eras, parte em busca de Sloth para pará-lo.
 
 ![Will Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Will%20Conceitual.png)
 ## 10.3. Atributos e Habilidades
@@ -149,3 +152,9 @@ Além do Will, outros personagens também fazem parte da história do jogo. A pr
 * **Lacaios:** Lacaios de Sloth, estão espalhados pelo mundo em diferentes eras para roubar a vontade dos seres vivos. Serão os inimigos de Will no decorrer do jogo, sendo divido em duas categorias: invencíveis, que Will deverá pular ou deslizar para desviá-los e vencíveis, que Will pode vencê-los batendo neles.
 
 ![Lacaio Conceitual](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Lacaio%20Conceitual.png)
+
+# 12. Progresso do Jogo
+Todas as habilidades de Will serão descobertas durante as fases. As habilidades estarão disponíveis deste o inicio do jogo, porem elas só serão ensinadas no decorrer que o jogador passa as fases.
+Na tabela abaixo, mostramos o *beat chart*, do jogo Traveling Will
+
+![Beat Chart](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Beat%20Char.png)
