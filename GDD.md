@@ -31,6 +31,8 @@
 
 [15. Coletáveis](#15-coletaveis)
 
+[16. Músicas e Efeitos Sonoros](#16-musicas-e-efeitos-sonoros)
+
 
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
@@ -218,3 +220,44 @@ Cada fase possuirá seu próprio coletável, mas todos terão o mesmo comportame
 ## Nível 1.3 - _Show_ de _Rock_
 
 ![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/master/res/3/collectable.png)
+
+# 16. Músicas e Efeitos Sonoros
+
+## Níveis
+
+### Músicas
+
+#### Música 01: Floresta
+Essa música possui sons de instrumentos de madeira a fim de combinar com o _design_ da seção do nível. Utilizada durante um terço do nível introdutório, utiliza-se de instrumentos como flauta de Pã e harpa, em uma velocidade de 100 bpm.
+
+#### Música 02: Limbo
+Essa música possui a mesma melodia da música da floresta, mas com instrumentação diferente. Utilizando de sons graves e sintetizados, é utilizada na segunda seção da fase introdutória com a intenção de evocar o sublime, também possui velocidade de 100 bpm.
+
+#### Música 03: Show de Rock
+Com a mesma melodia da fase introdutória, utiliza instrumentos como bateria e guitarra para passar a sensação de que Will está em um _show_ de _rock_, algo também indicado pelo _design_ da fase. Possui 100 bpm e encerra o nível.
+
+#### Música 04: Idade da Pedra
+Essa música busca passar a sensação de primitivo. Utiliza-se de piano staccatíssimo e tímpanos para isso. Possui velocidade de 120 bpm. Ela é tocada ao longo do segundo nível, que envolve dinossauros e afins.
+
+#### Música 05: Revolução Industrial
+Utilizada na fase homônima, utiliza coral e cravos em ritmo de valsa para remeter à nobreza. O coral canta o tema de Will em agradecimento.
+
+### Efeitos Sonoros
+
+### SFX 01: Boom com caixa
+Utilizado na derrota de Will ao bater em um inimigo.
+
+### SFX 02: Pow
+Utilizado quando o Will bate.
+
+### SFX 03: Woosh
+Utilizado no pulo do Will.
+
+### SFX 04: Slide
+Utilizado quando o Will desliza.
+
+### SFX 05: Clique
+Utilizado ao clicar em algo no jogo.
+
+### SFX 06: Sair
+Utilizado ao sair de uma tela.
