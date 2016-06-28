@@ -24,6 +24,9 @@
 [11. Personagens do Mundo do Jogo](#11-personagens-do-mundo-do-jogo)
 
 [12. Progresso do Jogo](#12-progresso-do-jogo)
+
+[13. Mecânicas Universais](#13-mecanicas-universais)
+
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
@@ -36,6 +39,7 @@
 |João Paulo Busche|24/05/2016|0.1.6|Inclusão da sessão 9|
 |João Paulo Busche|25/05/2016|0.1.7|Inclusão das sessões 10 e 11|
 |João Paulo Busche|17/06/2016|0.2.0|Inclusão da sessão 12|
+|João Vitor Araujo|28/06/2016|0.2.1|Inclusão da sessão 13|
 
 
 # 1. Apresentação do Jogo
@@ -158,3 +162,10 @@ Todas as habilidades de Will serão descobertas durante as fases. As habilidades
 Na tabela abaixo, mostramos o *beat chart*, do jogo Traveling Will
 
 ![Beat Chart](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Beat%20Char.png)
+
+# 13. Mecânicas Universais
+
+## 13.1 Plataformas
+Cada fase terá plataformas com a altura ajustada de acordo com as notas da música. Devido ao modo como a música pode variar, as plataformas serão colidíveis apenas por cima, sendo possível atravessá-las de baixo pra e pelas laterais. Isso evita que o _level design_ da fase crie coletáveis impossíveis de se coletar e afins. Cada plataforma possui 20 _pixels_ de largura e altura variável. Tal medida é baseada na velocidade média das músicas das fases do jogo.
+
+
