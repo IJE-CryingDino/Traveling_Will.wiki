@@ -29,6 +29,9 @@
 
 [14. Níveis](#14-niveis)
 
+[15. Coletáveis](#15-coletaveis)
+
+
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
 |----|----|----|----|
@@ -43,6 +46,7 @@
 |João Paulo Busche|17/06/2016|0.2.0|Inclusão da sessão 12|
 |João Vitor Araujo|28/06/2016|0.2.1|Inclusão da sessão 13|
 |João Vitor Araujo|28/06/2016|0.2.2|Inclusão da sessão 14|
+|João Vitor Araujo|28/06/2016|0.2.3|Inclusão da sessão 15|
 
 
 # 1. Apresentação do Jogo
@@ -181,6 +185,7 @@ Limbo é o local no qual o Will escolherá para qual fase irá a seguir. Esse é
 ## Nível 1
 
 **Nome**: Introdução
+
 **Descrição**: Nesse nível conhecemos Will, o protagonista do jogo. Ele está em uma floresta, no ano de 2016, descansando quando, de repente, ele vê que os animais perdendo a vontade e percebe que a culpa é do Sloth. A primeira parte da fase passa-se em uma floresta, onde Will vai atrás de um lacaio do Sloth. Ao fim da primeira parte da fase, Will entra em um portal e viaja para o limbo onde as personificações dos sentimentos habitam, que é onde ocorre a segunda parte da fase. Ao sair do Limbo através de um portal, Will encontra-se em um _show_ de _rock_ em 1994. Após atravessar a terceira parte da fase nesse local, encontra Sloth, que está sugando a vontade de todos ao redor. Ao encontrá-lo, Sloth foge e Will o persegue, indo novamente ao limbo.
 
 Cada parte da fase possui coletáveis próprios: a floresta possui pássaros, o limbo possui _orbs_ e o _show_ de _rock_ possui latas. A música é a mesma em todas as três partes, entretanto, ela possui sons derivados de instrumentos que remetam a floresta, como a flauta de Pã. A segunda parte possui sons mais sintetizados e a terceira possui sons baseados em instrumentos comumente utilizados em _shows_ de _rock_.
@@ -188,10 +193,28 @@ Cada parte da fase possui coletáveis próprios: a floresta possui pássaros, o 
 ## Nível 2
 
 **Nome**: Idade da Pedra
+
 **Descrição**: Seguindo o rastro de Sloth, Will vai para o período jurássico, onde Sloth está roubando a vontade dos dinossauros. Para impedir isso, Will corre atrás dele na esperança de detê-lo. Os coletáveis da fase são ossos e a música inclui piano e xilofone, buscando passar um caráter primitivo.
 
 
 ## Nível 3
 
 **Nome**: Revolução Industrial
+
 **Descrição**: Após o fracasso em encontrar Sloth no idade da pedra, Will parte à sua procura nos tempos industriais. A fase possui pequenas engrenagens como coletáveis e sua música inclui um coral sintetizado e remete à nobreza do período clássico.
+
+# 15. Coletáveis
+
+Cada fase possuirá seu próprio coletável, mas todos terão o mesmo comportamento. Eles representarão notas musicais e coletá-los tocará sons que complementam a música. Os coletáveis são baseados na ambientação de cada fase.
+
+## Nível 1.1 - Floresta
+
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/master/res/1/collectable.png)
+
+## Nível 1.2 - Limbo
+
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/master/res/2/collectable.png)
+
+## Nível 1.3 - _Show_ de _Rock_
+
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/master/res/3/collectable.png)
