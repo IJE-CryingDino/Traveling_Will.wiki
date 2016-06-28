@@ -25,13 +25,13 @@
 
 [12. Progresso do Jogo](#12-progresso-do-jogo)
 
-[13. Mecânicas Universais](#13-mecanicas-universais)
+[13. Mecânicas Universais](#13-mecânicas-universais)
 
-[14. Níveis](#14-niveis)
+[14. Níveis](#14-níveis)
 
-[15. Coletáveis](#15-coletaveis)
+[15. Coletáveis](#15-coletáveis)
 
-[16. Músicas e Efeitos Sonoros](#16-musicas-e-efeitos-sonoros)
+[16. Músicas e Efeitos Sonoros](#16-músicas-e-efeitos-sonoros)
 
 
 ## Tabela de Versões
