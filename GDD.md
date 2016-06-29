@@ -33,6 +33,10 @@
 
 [16. Músicas e Efeitos Sonoros](#16-músicas-e-efeitos-sonoros)
 
+[17. Inimigos](#17-inimigos)
+
+[18. Visão Geral do Mundo do Jogo](#18-visão-geral-do-mundo-do-jogo)
+
 
 ## Tabela de Versões
 |Ator|Data|Versão|Alteração|
@@ -49,6 +53,8 @@
 |João Vitor Araujo|28/06/2016|0.2.1|Inclusão da sessão 13|
 |João Vitor Araujo|28/06/2016|0.2.2|Inclusão da sessão 14|
 |João Vitor Araujo|28/06/2016|0.2.3|Inclusão da sessão 15|
+|João Vitor Araujo|28/06/2016|0.2.4|Inclusão da sessão 16|
+|João Paulo Busche|28/06/2016|0.2.5|Inclusão das sessões 17 e 18|
 
 
 # 1. Apresentação do Jogo
@@ -261,3 +267,16 @@ Utilizado ao clicar em algo no jogo.
 
 ### SFX 06: Sair
 Utilizado ao sair de uma tela.
+
+# 17. Inimigos
+
+Os principais inimigos do Will, durante o jogo, será os lacaios de Sloth. Estes inimigos são divididos em duas categorias: invencíveis, que Will deverá pular ou deslizar para desviá-los e vencíveis, que Will pode vencê-los batendo neles.
+
+## Lacaio Sloth - Invencível
+
+
+## Lacaio Sloth - Vencível
+
+# 18. Visão Geral do Mundo do Jogo
+
+A visão geral do jogo se encontrara no Limbo: Limbo é o local onde o jogador poderá escolher qual fase quer jogar, deste que ele já tenha jogado a fase previamente no modo história. Estas informações estarão apresentadas ao jogador de uma forma semelhante ao escolha de fase do jogo *Super Mario*, o jogador poderá navegar neste local por teclado ou *mouse*. Haverá uma musica de fundo, que irá se repetir caso acabe, e os efeitos sonoros de sair e de clique.
