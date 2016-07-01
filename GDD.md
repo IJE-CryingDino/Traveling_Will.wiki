@@ -120,7 +120,7 @@ O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, te
 * **Sair:** Opção onde o jogador encerra o jogo.
   *  Tela de Abertura
 
-  ![Abertura](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Menu-Inicial.jpg)
+  ![Abertura](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Menu.png)
 
   * Tela de Opções
 
@@ -129,7 +129,7 @@ O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, te
 A tela de crédito será uma opção na tela de abertura. Nessa tela, contém o nome de todos os integrantes e suas respectivas funções no desenvolvimento do jogo.
 * Tela de Crédito
 
-  ![Crédito](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Credito.jpg)
+  ![Crédito](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Creditos.png)
 
 # 7. Câmera e HUD
 ## 7.1. Câmera
@@ -272,11 +272,13 @@ Utilizado ao sair de uma tela.
 
 Os principais inimigos do Will, durante o jogo, será os lacaios de Sloth. Estes inimigos são divididos em duas categorias: invencíveis, que Will deverá pular ou deslizar para desviá-los e vencíveis, que Will pode vencê-los batendo neles.
 
-## Lacaio Sloth - Invencível
-
-
 ## Lacaio Sloth - Vencível
+![Inimigo 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Inimigo%201.png)
+
+## Lacaio Sloth - Invencível
+![Inimigo 2](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Inimigo%202.png)
 
 # 18. Visão Geral do Mundo do Jogo
 
 A visão geral do jogo se encontrara no Limbo: Limbo é o local onde o jogador poderá escolher qual fase quer jogar, deste que ele já tenha jogado a fase previamente no modo história. Estas informações estarão apresentadas ao jogador de uma forma semelhante ao escolha de fase do jogo *Super Mario*, o jogador poderá navegar neste local por teclado ou *mouse*. Haverá uma musica de fundo, que irá se repetir caso acabe, e os efeitos sonoros de sair e de clique.
+![Fases](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Fases.png)
