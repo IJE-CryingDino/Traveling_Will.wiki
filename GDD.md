@@ -55,6 +55,7 @@
 |João Vitor Araujo|28/06/2016|0.2.3|Inclusão da sessão 15|
 |João Vitor Araujo|28/06/2016|0.2.4|Inclusão da sessão 16|
 |João Paulo Busche|28/06/2016|0.2.5|Inclusão das sessões 17 e 18|
+|João Paulo Busche|06/07/2016|1.0.0|Versão Final do GDD|
 
 
 # 1. Apresentação do Jogo
@@ -207,9 +208,15 @@ Cada parte da fase possui coletáveis próprios: a floresta possui pássaros, o 
 
 ## Nível 3
 
+**Nome**: Périodo Edo
+
+**Descrição**: Após o fracasso em encontrar Sloth no idade da pedra, Will parte à sua procura nos périodo Edo. A fase possui pequenas flores de sakura como coletáveis e sua música possui um tom mais oriental, qu e remete à cultura japonesa.
+
+## Nível 4
+
 **Nome**: Revolução Industrial
 
-**Descrição**: Após o fracasso em encontrar Sloth no idade da pedra, Will parte à sua procura nos tempos industriais. A fase possui pequenas engrenagens como coletáveis e sua música inclui um coral sintetizado e remete à nobreza do período clássico.
+**Descrição**: Após retonar as vontandes das Pessoas no périodo Edo, Will continua sua busca pelo sltoh nos tempos da era industrial. A fase possui pequenas engrenagens como coletáveis e sua música inclui um coral sintetizado e remete à nobreza do período clássico
 
 # 15. Coletáveis
 
@@ -227,28 +234,41 @@ Cada fase possuirá seu próprio coletável, mas todos terão o mesmo comportame
 
 ![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/master/res/3/collectable.png)
 
+## Nível 2 - Idade da Pedra
+
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/4/collectable.png)
+
+## Nível 3 -Périodo Edo
+
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/6/collectable.png)
+
+## Nível 4 - Revolução Industrial
+
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/5/collectable.png)
+
 # 16. Músicas e Efeitos Sonoros
 
-## Níveis
+## Músicas
 
-### Músicas
-
-#### Música 01: Floresta
+### Música 01: Floresta
 Essa música possui sons de instrumentos de madeira a fim de combinar com o _design_ da seção do nível. Utilizada durante um terço do nível introdutório, utiliza-se de instrumentos como flauta de Pã e harpa, em uma velocidade de 100 bpm.
 
-#### Música 02: Limbo
+### Música 02: Limbo
 Essa música possui a mesma melodia da música da floresta, mas com instrumentação diferente. Utilizando de sons graves e sintetizados, é utilizada na segunda seção da fase introdutória com a intenção de evocar o sublime, também possui velocidade de 100 bpm.
 
-#### Música 03: Show de Rock
+### Música 03: Show de Rock
 Com a mesma melodia da fase introdutória, utiliza instrumentos como bateria e guitarra para passar a sensação de que Will está em um _show_ de _rock_, algo também indicado pelo _design_ da fase. Possui 100 bpm e encerra o nível.
 
-#### Música 04: Idade da Pedra
+### Música 04: Idade da Pedra
 Essa música busca passar a sensação de primitivo. Utiliza-se de piano staccatíssimo e tímpanos para isso. Possui velocidade de 120 bpm. Ela é tocada ao longo do segundo nível, que envolve dinossauros e afins.
 
-#### Música 05: Revolução Industrial
+### Música 05: Périodo Edo
+Essa música busca passar a sensação de estamos no orinte. Utiliza-se instrumentos tradicionais do oriente como o Koto. Tocada ao longo da terceira fase, que se passa no périodo Edo.
+
+### Música 06: Revolução Industrial
 Utilizada na fase homônima, utiliza coral e cravos em ritmo de valsa para remeter à nobreza. O coral canta o tema de Will em agradecimento.
 
-### Efeitos Sonoros
+## Efeitos Sonoros
 
 ### SFX 01: Boom com caixa
 Utilizado na derrota de Will ao bater em um inimigo.
