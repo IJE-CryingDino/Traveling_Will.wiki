@@ -88,7 +88,7 @@ Tabela de Controle na Tela de Início/Menu
 |Teclado|*Joystick*(Xbox)|Ação|
 |----|----|----|
 |![Tecla C](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20C.png)|![Botão X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20X.png)|Selecionar|
-|![Tecla Down e Up](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down-Up.png)|![D-Pad Down e Up](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down-Up.png)|Percorrer pelo Menu|
+|![Teclas de Setas](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Setas%20Menu.png)|![D-Pad](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad.png)|Percorrer pelo Menu|
 
 
 # 4. Front End
@@ -120,7 +120,7 @@ O menu do jogo é a primeira tela onde o jogador poderá interagir com mouse, te
 * **Sair:** Opção onde o jogador encerra o jogo.
   *  Tela de Abertura
 
-  ![Abertura](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Menu.png)
+  ![Abertura](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Menu.jpg)
 
   * Tela de Opções
 
