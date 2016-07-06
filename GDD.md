@@ -208,7 +208,7 @@ Cada parte da fase possui coletáveis próprios: a floresta possui pássaros, o 
 
 ## Nível 3
 
-**Nome**: Périodo Edo
+**Nome**: Japão
 
 **Descrição**: Após o fracasso em encontrar Sloth no idade da pedra, Will parte à sua procura nos périodo Edo. A fase possui pequenas flores de sakura como coletáveis e sua música possui um tom mais oriental, qu e remete à cultura japonesa.
 
@@ -238,13 +238,13 @@ Cada fase possuirá seu próprio coletável, mas todos terão o mesmo comportame
 
 ![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/4/collectable.png)
 
-## Nível 3 -Périodo Edo
+## Nível 3 -Japão
 
-![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/6/collectable.png)
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/5/collectable.png)
 
 ## Nível 4 - Revolução Industrial
 
-![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/5/collectable.png)
+![Collectable 1](https://github.com/IJE-CryingDino/Traveling_Will/blob/development/res/6/collectable.png)
 
 # 16. Músicas e Efeitos Sonoros
 
@@ -262,7 +262,7 @@ Com a mesma melodia da fase introdutória, utiliza instrumentos como bateria e g
 ### Música 04: Idade da Pedra
 Essa música busca passar a sensação de primitivo. Utiliza-se de piano staccatíssimo e tímpanos para isso. Possui velocidade de 120 bpm. Ela é tocada ao longo do segundo nível, que envolve dinossauros e afins.
 
-### Música 05: Périodo Edo
+### Música 05: Japão
 Essa música busca passar a sensação de estamos no orinte. Utiliza-se instrumentos tradicionais do oriente como o Koto. Tocada ao longo da terceira fase, que se passa no périodo Edo.
 
 ### Música 06: Revolução Industrial
