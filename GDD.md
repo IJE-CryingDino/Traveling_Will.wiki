@@ -78,18 +78,18 @@
 
   Tabela de Controle no Jogo
 
-|Teclado|*Joystick*(Xbox)|Ação|
+|Teclado|Ação|
 |----|----|----|
-|![Tecla Space](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Space.png)|![Botao A](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20A.png)|Pular|
-|![Tecla Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down.png)|![D-Pad Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad%20Down.png)|Deslizar|
-|![Tecla X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20X.png)|![Botão B](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20B.png)|Bater|
+|![Tecla Space](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Space.png)|Pular|
+|![Tecla Down](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Down.png)|Deslizar|
+|![Tecla X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20X.png)|Bater|
 
 Tabela de Controle na Tela de Início/Menu
 
-|Teclado|*Joystick*(Xbox)|Ação|
+|Teclado|Ação|
 |----|----|----|
-|![Tecla C](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Tecla%20C.png)|![Botão X](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Bot%C3%A3o%20X.png)|Selecionar|
-|![Teclas de Setas](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Setas%20Menu.png)|![D-Pad](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/D-Pad.png)|Percorrer pelo Menu|
+|![Enter](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Enter.png)|Selecionar|
+|![Teclas de Setas](https://github.com/IJE-CryingDino/Traveling_Will/blob/documentation/img/Setas%20Menu.png)|Percorrer pelo Menu|
 
 
 # 4. Front End
